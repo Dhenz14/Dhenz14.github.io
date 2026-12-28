@@ -1,0 +1,15 @@
+{
+  "type": "forever_pool_magnet",
+  "version": 1,
+  "poolId": "pool_23ACB9758EFE021E",
+  "name": "neurawave",
+  "coordinatorAccount": "curatorhulk",
+  "coordinatorUrl": "https://pool-23acb9758efe021e.invalid",
+  "createdAt": "2026-12-28T17:56:28Z",
+  "coordinatorPeerId": "12D3KooWNiZbYcyMPMbCznpxQW5Ux29KcEZdmYmKP3NxSQvjextD",
+  "relayMultiaddrs": [
+    "/dns4/lax.dget.top/tcp/443/wss/p2p/12D3KooWChmM8VwcfhZ8FLM3xgs3vKkVQQgUUi943NsogXEruok4",
+    "/dns4/sin.dget.top/tcp/443/wss/p2p/12D3KooWFyDX1fapRZxX3f9ABrrdRtAg9LxJKLnRXfWyqcehxaBB",
+    "/dns4/3.pubsub.robonomics.network/tcp/443/wss/p2p/12D3KooWMDYKL1Gz85SY2gRNuzYZ7Pgg8yYxRWn8MKzVH97nXah1"
+  ]
+}
